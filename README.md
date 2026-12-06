@@ -67,7 +67,7 @@
 - [hqztrue/LeetCodeSolutions](https://github.com/hqztrue/LeetCodeSolutions) - Theoretical solutions for LeetCode problems.
 - [Yawn-Sean/Daily_CF_Problems](https://github.com/Yawn-Sean/Daily_CF_Problems) - To practice your competitive programming skills, try solving daily Codeforces problems!
 - [rigtorp/SPSCQueue](https://github.com/rigtorp/SPSCQueue) - A bounded single-producer single-consumer wait-free and lock-free queue written in C++20
-- [quasar-chunawala/qc-xstd](https://github.com/quasar-chunawala/qc-xstd) - A collection of standard containers, RAII wrappers for modern C++ and used in quantitative trading and finance.
+- [quasar-chunawala/qxlib](https://github.com/quasar-chunawala/qxlib) - Implementations of standard containers and lock-free data-structures.
 - [LouisSch/Backtest-Engine](https://github.com/LouisSch/Backtest-Engine) - A modular high-performance C++ backtesting engine featuring GBM + Jump tick simulation and multiple plug-and-play trading strategies. Containerized with Docker for easy execution.
 - [nragland37/cpp-projects](https://github.com/nragland37/cpp-projects) - Collection of 50 C++ Projects, Algorithms, Data Structures & Learning Materials
 - [walkccc/LeetCode](https://github.com/walkccc/LeetCode) - 💡 LeetCode in C++23/Java/Python/MySQL/TypeScript (respect coding conventions)
@@ -581,7 +581,7 @@
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [awesome-android-root/awesome-android-root](https://github.com/awesome-android-root/awesome-android-root) - Discover best root apps, Magisk, KernelSu & LSPosed(xposed) modules & rooting guides
 - [apify/crawlee](https://github.com/apify/crawlee) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for AI, LLMs, RAG, or GPTs. Download HTML, PDF, JPG, PNG, and o
-- [debridmediamanager/debrid-media-manager](https://github.com/debridmediamanager/debrid-media-manager) - Curate an infinite media library
+- [debridmediamanager/debrid-media-manager](https://github.com/debridmediamanager/debrid-media-manager) - Debrid Media Manager. Curate an infinite media library. A free web app to search, add and manage torrents on Real-Debrid, AllDebrid, TorBox, Premiumize, Offcloud, Debrid-Link and put.io. Hashlists, a 
 - [Viren070/AIOStreams](https://github.com/Viren070/AIOStreams) - AIOStreams brings your Stremio addons, debrid services and Usenet together into one list, filtered, sorted and formatted your way, and plays it in Stremio or in its own apps for every screen.
 - [appwrite/appwrite](https://github.com/appwrite/appwrite) - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 - [IgnisDa/ryot](https://github.com/IgnisDa/ryot) - Roll your own tracker!

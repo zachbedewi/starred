@@ -305,7 +305,7 @@
 
 ## android 
 
-- [lab-ok/galaxy-optimization-advanced-tool](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
+- [lab-ok/galaxy-goat](https://github.com/lab-ok/galaxy-goat) - GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
 - [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation) - Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your privacy, the security and battery life of your device.
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [albertomosconi/foss-apps](https://github.com/albertomosconi/foss-apps) - 📦 Archived — Open-source Android apps. Continued at github.com/fiedri/awesome-android-apps
@@ -1046,7 +1046,7 @@
 
 ## jetpack-compose 
 
-- [lab-ok/galaxy-optimization-advanced-tool](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
+- [lab-ok/galaxy-goat](https://github.com/lab-ok/galaxy-goat) - GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
 
 ## json 
 
@@ -1055,7 +1055,7 @@
 
 ## kotlin 
 
-- [lab-ok/galaxy-optimization-advanced-tool](https://github.com/lab-ok/galaxy-optimization-advanced-tool) - Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
+- [lab-ok/galaxy-goat](https://github.com/lab-ok/galaxy-goat) - GOAT = Galaxy Optimization Advanced Tool. Galaxy tweaks without root — match Fold screen DPI, lock refresh rate, hide the status bar, debloat & more via Shizuku. English / 한국어
 - [deniscerri/ytdlnis](https://github.com/deniscerri/ytdlnis) - Full-featured audio/video downloader for Android using yt-dlp
 - [Psyhackological/AAA](https://github.com/Psyhackological/AAA) - :iphone: Curated list of THE BEST FOSS Android apps to maximize your freedom & privacy!
 - [librefind/librefind](https://github.com/librefind/librefind) - Discover and replace proprietary apps with FOSS alternatives
@@ -1401,7 +1401,7 @@
 - [ankitects/anki](https://github.com/ankitects/anki) - Anki is a smart spaced repetition flashcard program
 - [daveight/ankicode](https://github.com/daveight/ankicode) - AnkiCode - algorithms memorization app based on Anki
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
-- [IgnisDa/ryot](https://github.com/IgnisDa/ryot) - Roll your own tracker!
+- [ignisda/ryot](https://github.com/ignisda/ryot) - Roll your own tracker!
 - [TigerVNC/tigervnc](https://github.com/TigerVNC/tigervnc) - High performance, multi-platform VNC client and server
 - [srid/nixos-unified](https://github.com/srid/nixos-unified) - Unify NixOS + nix-darwin + home-manager configuration in a single flake, while providing a consistent interface at DX and UX level.
 - [sachac/.emacs.d](https://github.com/sachac/.emacs.d) - Emacs configuration

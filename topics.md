@@ -1347,6 +1347,7 @@
 
 ## others 
 
+- [janestreet/agent_skills](https://github.com/janestreet/agent_skills) - Agent skills
 - [bitbloxhub/nixos-config](https://github.com/bitbloxhub/nixos-config) - my nixos config
 - [itxjobe/samsungdebloat](https://github.com/itxjobe/samsungdebloat) - Debloat toolkit for Galaxy S25, S26 and Z Fold 8 (OneUI 8, 8.5, 9). Canta presets, ADB scripts, package database. No root.
 - [evgen2571/wallpapers](https://github.com/evgen2571/wallpapers) - just my wallpaper collection
